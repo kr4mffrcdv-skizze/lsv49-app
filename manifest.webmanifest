@@ -1,0 +1,21 @@
+{
+  "name": "LSV 49 Oettersdorf",
+  "short_name": "LSV 49",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061333",
+  "theme_color": "#061333",
+  "icons": [
+    {
+      "src": "lsv-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "lsv-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
